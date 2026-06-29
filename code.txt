@@ -1,0 +1,2 @@
+msg = str "Hi, Universe!\n"
+start = out msg
